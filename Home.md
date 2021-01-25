@@ -15,4 +15,4 @@ How to (Win10):
 - Control panel > System and Security > System > System Protection > System Restore
 - Choose restore point and boom!
 - Can NOT be interrupted
-- can also be run with 'rstrui.exe'
+- Can also be run with 'rstrui.exe'
