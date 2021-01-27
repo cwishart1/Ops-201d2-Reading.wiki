@@ -13,3 +13,22 @@ Reading 03 - Help Desk:
     asking question
     changing perspective 
     evaluate evidence
+
+Lecture Notes:
+
+- Service Desk- interaction within company
+     Local- support team at every location
+     Centralized- one team to support a large area
+     Follow the sun- 24/7 support
+- Call center- interaction with customers, connect them to the right people
+- Help desk- call center with tech knowledge
+
+- Triage- event prioritization, goes high, medium and low
+- Incident
+- Escalate- tried to fix incident unsuccessfully, document it and 'escalate' to higher level technician 
+- Assignment
+- Resolution- Does the customer agree its fixed?
+
+- Spiceworks- free tool to document technology in a company and possible issues with said tech
+- Program file(x86) stores 32 bit programs
+
