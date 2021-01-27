@@ -9,3 +9,7 @@ Reading 03 - Help Desk:
 - Soft skills- communication, personal, writing and training skills
 - Many applicants are rejected for a lack of soft skills
 - Critical thinking is the heart of tech support
+    active thinking
+    asking question
+    changing perspective 
+    evaluate evidence
