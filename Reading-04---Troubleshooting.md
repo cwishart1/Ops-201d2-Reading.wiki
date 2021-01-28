@@ -6,3 +6,11 @@ Reading 04 - Troubleshooting:
 - Always have backup plans in case your first choice doesn't work
 - After fixing consider making preventative measures to save future heartache
 - Always document the fix to help other people possibly having the same issue
+
+
+Lecture Notes:
+
+- ITIL classification
+  Issue- one time hiccup
+  Problem- recurring issue 
+  
